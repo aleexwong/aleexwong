@@ -71,6 +71,6 @@ A Retrieval-Augmented Generation (RAG) assistant that answers BMO Vancouver Mara
 
 ## Now
 
-Building AI race prediction and coaching agents for TrainPace on MCP + Firebase.
+Just shipped [TrainPace Coach](https://chat.trainpace.com), a RAG chatbot for race-day questions. Next up: AI race prediction for TrainPace on MCP + Firebase.
 
 **Open to full-stack and SDET roles.** Reach me on [LinkedIn](https://linkedin.com/in/aleexwong).
