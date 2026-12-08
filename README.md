@@ -33,9 +33,18 @@ A PWA that turns messy recurring spending into one clear number.
 - Free regional cost calculators (US/CA/AU/UK) and a no-account try mode
 - Sentry, PostHog funnel events, dark mode, Playwright smoke tests
 
-### TriggerMap — product case study
-21 days of manual UX observation mapping how a consumer app drives engagement. No scraping, just systems thinking applied to product design.
-[Read the case study](https://shrub-shift-a82.notion.site/TriggerMap-UberEats-21-Days-213ec0fe600280c1bb91e4fbc1058dfb)
+### TrainPace Coach — RAG chatbot for race-day questions
+**Live:** [chat.trainpace.com](https://chat.trainpace.com) (password-gated demo, access on request) · Next.js, TypeScript, Vercel AI SDK, Cohere, Supabase pgvector
+
+A Retrieval-Augmented Generation (RAG) assistant that answers BMO Vancouver Marathon questions with cited sources.
+
+- Retrieval pipeline: Cohere embeddings, pgvector similarity search, then Cohere reranking before generation
+- Every answer cites its sources, so you can check what it says
+- Token budgets and context truncation to keep LLM costs bounded
+- Evaluation harness with graded test cases and a model-comparison lab, plus RAG, security and Playwright test suites
+- Auth.js accounts, Postgres chat history via Drizzle ORM
+
+**Also:** [claude-skills](https://github.com/aleexwong/claude-skills) (agent skills for Claude Code, including design-taste) · [claude-animated-shorts](https://github.com/aleexwong/claude-animated-shorts) (Claude skill for animated story shorts with three.js + Remotion) · [TriggerMap](https://shrub-shift-a82.notion.site/TriggerMap-UberEats-21-Days-213ec0fe600280c1bb91e4fbc1058dfb) (21-day product UX case study)
 
 ---
 
@@ -54,7 +63,7 @@ A PWA that turns messy recurring spending into one clear number.
 **Languages** TypeScript · JavaScript · Python · Java · SQL  
 **Frontend** React 18 · Next.js · Vite · Tailwind · shadcn/ui · React Hook Form + Zod  
 **Backend** Node.js · Express · Next.js Server Actions · Firebase Auth/Firestore · MongoDB · MySQL  
-**AI** Google Gemini · OpenAI (Vercel AI SDK) · MCP  
+**AI** Google Gemini · OpenAI · Cohere · Vercel AI SDK · RAG (pgvector) · MCP  
 **Testing** Playwright · WebdriverIO · Appium · GitHub Actions  
 **Platform** Vercel · Docker · AWS · Stripe · Sentry · PostHog
 
@@ -62,6 +71,6 @@ A PWA that turns messy recurring spending into one clear number.
 
 ## Now
 
-Building AI race prediction and coaching agents for TrainPace on MCP + Firebase.
+Just shipped [TrainPace Coach](https://chat.trainpace.com), a RAG chatbot for race-day questions. Next up: AI race prediction for TrainPace on MCP + Firebase.
 
 **Open to full-stack and SDET roles.** Reach me on [LinkedIn](https://linkedin.com/in/aleexwong).
