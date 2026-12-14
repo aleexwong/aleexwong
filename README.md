@@ -34,11 +34,11 @@ A PWA that turns messy recurring spending into one clear number.
 - Sentry, PostHog funnel events, dark mode, Playwright smoke tests
 
 ### TrainPace Coach — RAG chatbot for race-day questions
-**Live:** [chat.trainpace.com](https://chat.trainpace.com) (password-gated demo, access on request) · Next.js, TypeScript, Vercel AI SDK, Cohere, Supabase pgvector
+**Live:** [chat.trainpace.com](https://chat.trainpace.com) · Next.js, TypeScript, Vercel AI SDK, Cohere, Supabase pgvector
 
 A Retrieval-Augmented Generation (RAG) assistant that answers BMO Vancouver Marathon questions with cited sources.
 
-- Retrieval pipeline: Cohere embeddings, pgvector similarity search, then Cohere reranking before generation
+- Cohere pipeline end to end: embed-v4.0 embeddings, pgvector + lexical hybrid search, rerank-v3.5 reranking, and Command A+ generation
 - Every answer cites its sources, so you can check what it says
 - Token budgets and context truncation to keep LLM costs bounded
 - Evaluation harness with graded test cases and a model-comparison lab, plus RAG, security and Playwright test suites
